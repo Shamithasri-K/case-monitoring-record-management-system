@@ -67,7 +67,6 @@ case-monitoring-record-management-system/
 │
 ├── screenshots/
 │
-├── docs/
 │
 ├── README.md
 ├── .gitignore
